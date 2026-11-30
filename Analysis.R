@@ -121,4 +121,11 @@ write.csv(summary_table, "figures/table1_summary_by_region.csv", row.names = FAL
 
 
 
+# ---------------------------------------------------------------------
+# SECTION 6. Hypothesis test
+# ---------------------------------------------------------------------
+print(shapiro.test(countries$change))                            # normality check
+print(pairwise.wilcox.test(countries$change, countries$region))  # main test (decision tree)
+print(kruskal.test(change ~ region, data = countries))           # supporting overall check
+
 
