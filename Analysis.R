@@ -103,6 +103,9 @@ boxplot(change ~ region, data = countries,
                legend = paste(levels(countries$region), " (n = ", table(countries$region), ")"),
                fill   = region_cols,
                bty    = "n")
+        medians <- aggregate(change ~ region, data = countries, FUN = median)
+        text(1:3, medians$change, labels = round(medians$change, 1), pos = 3, font = 2)
+        
 dev.off()
 
 # ---------------------------------------------------------------------
