@@ -27,7 +27,6 @@ print(table(df$region))
 dir.create("data/processed", showWarnings = FALSE)
 write.csv(df, "data/processed/inflation_by_region.csv", row.names = FALSE)
 
-
 # ---------------------------------------------------------------------
 # SECTION 2. Descriptive statistics
 # ---------------------------------------------------------------------
