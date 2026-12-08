@@ -53,16 +53,20 @@ png("figures/fig1_histogram.png", width = 900, height = 650)
 hist(countries$change,
      main = "Figure 1. Change in food inflation across 25 countries",
      xlab = "Change in food inflation (percentage points, after minus before)",
-     ylab = "Number of countries")
+     ylab = "Number of countries",
+     col = "lightgrey")
+curve(dnorm(x, mean(countries$change), sd(countries$change)) * 25 * 10,
+      add = TRUE, col = "blue", lwd = 2)
 abline(v = 0, lty = 2)
 abline(v = median(countries$change), col = "red", lwd = 2)
 legend("topleft",
-       legend = c("No change (0)", "Median change"),
-       col = c("black", "red"),
-       lty = c(2, 1),
+       legend = c("Normal curve","No change (0)", "Median change"),
+       col = c("blue","black", "red"),
+       lty = c(1,2, 1),
+       lwd = c(2, 1, 2),
        bty = "n")
 dev.off()
-hist(countries$change, main = "Figure 1. Change in food inflation across 25 countries", xlab = "Change in food inflation (percentage points, after minus before)", ylab = "Number of countries")
+
 
 
 # ---------------------------------------------------------------------
@@ -81,6 +85,9 @@ boxplot(change ~ region, data = countries,
                legend = paste(levels(countries$region), " (n = ", table(countries$region), ")"),
                fill   = region_cols,
                bty    = "n")
+        medians <- aggregate(change ~ region, data = countries, FUN = median)
+        text(1:3, medians$change, labels = round(medians$change, 1), pos = 3, font = 2)
+        
 dev.off()
 
 # ---------------------------------------------------------------------
