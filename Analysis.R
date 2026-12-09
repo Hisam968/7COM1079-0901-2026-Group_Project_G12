@@ -30,19 +30,15 @@ write.csv(df, "data/processed/inflation_by_region.csv", row.names = FALSE)
 # ---------------------------------------------------------------------
 # SECTION 2. Descriptive statistics                         (Hisam)
 # ---------------------------------------------------------------------
-print(summary(countries$change))
-print(sd(countries$change))
+print(summary(df$Inflation))
+print(sd(df$Inflation))
 
 
-print(summary(countries$inflation_before))
-print(summary(countries$inflation_after))
+print(aggregate(Inflation ~ region, data = df, FUN = median))
 
-print(aggregate(change ~ region, data = countries, FUN = median))
-print(aggregate(change ~ region, data = countries, FUN = mean))
+print(aggregate(Inflation ~ region, data = df, FUN = mean))
 
-
-print(aggregate(cbind(inflation_before, inflation_after) ~ region, data = countries, FUN = median))
-
+print(aggregate(Inflation ~ region, data = df, FUN = sd))
 
 # ---------------------------------------------------------------------
 # SECTION 3. Figure 1 - histogram of the change               
