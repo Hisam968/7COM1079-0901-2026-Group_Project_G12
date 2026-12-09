@@ -41,26 +41,24 @@ print(aggregate(Inflation ~ region, data = df, FUN = mean))
 print(aggregate(Inflation ~ region, data = df, FUN = sd))
 
 # ---------------------------------------------------------------------
-# SECTION 3. Figure 1 - histogram of the change               
+# SECTION 3. Figure 1 - histogram of inflation                 (Latifi)
 # ---------------------------------------------------------------------
 dir.create("figures", showWarnings = FALSE)
 png("figures/fig1_histogram.png", width = 900, height = 650)
-hist(countries$change,
-     main = "Figure 1. Change in food inflation across 25 countries",
-     xlab = "Change in food inflation (percentage points, after minus before)",
-     ylab = "Number of countries",
-     col = "lightgrey")
-curve(dnorm(x, mean(countries$change), sd(countries$change)) * 25 * 10,
-      add = TRUE, col = "blue", lwd = 2)
-abline(v = 0, lty = 2)
-abline(v = median(countries$change), col = "red", lwd = 2)
-legend("topleft",
-       legend = c("Normal curve","No change (0)", "Median change"),
-       col = c("blue","black", "red"),
-       lty = c(1,2, 1),
-       lwd = c(2, 1, 2),
-       bty = "n")
+hist(df$Inflation,
+     breaks = seq(-40, 380, by = 10),
+     col = "lightgrey",
+     main = "Figure 1. Food price inflation, Jan 2008 - Oct 2023 (25 countries)",
+     xlab = "Year-on-year food price inflation (%)",
+     ylab = "Number of months")
+curve(dnorm(x, mean(df$Inflation), sd(df$Inflation)) * nrow(df) * 10,
+      add = TRUE, col = "blue", lwd = 2)   # normal curve scaled to counts
+abline(v = median(df$Inflation), col = "red", lwd = 2)
+legend("topright",
+       legend = c("Normal curve", "Median"),
+       col = c("blue", "red"), lwd = 2, bty = "n")
 dev.off()
+
 
 
 
