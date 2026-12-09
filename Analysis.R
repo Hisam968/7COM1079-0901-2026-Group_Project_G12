@@ -41,7 +41,7 @@ print(aggregate(Inflation ~ region, data = df, FUN = mean))
 print(aggregate(Inflation ~ region, data = df, FUN = sd))
 
 # ---------------------------------------------------------------------
-# SECTION 3. Figure 1 - histogram of inflation                 (Latifi)
+# SECTION 3. Figure 1 - histogram of inflation                 (Muiz)
 # ---------------------------------------------------------------------
 dir.create("figures", showWarnings = FALSE)
 png("figures/fig1_histogram.png", width = 900, height = 650)
@@ -61,27 +61,27 @@ dev.off()
 
 
 
-
 # ---------------------------------------------------------------------
-# SECTION 4.  Box Plots
+# SECTION 4. Figure 2 - boxplot by region (main plot)            (Latifi)
 # ---------------------------------------------------------------------
-
 region_cols <- c("steelblue", "tomato", "seagreen")
 png("figures/fig2_boxplot_by_region.png", width = 900, height = 650)
-boxplot(change ~ region, data = countries,
+boxplot(Inflation ~ region, data = df,
         col = region_cols,
-        main = "Figure 2. Change in food inflation by region",
+        outpch = 16,                       # solid dots for outliers
+        outcex = 0.6,                      # smaller dots
+        outcol = rgb(0, 0, 0, 0.25),       # see-through, so overlapping dots don't form a black line
+        main = "Figure 2. Food price inflation by region, Jan 2008 - Oct 2023",
         xlab = "Region",
-        ylab = "Change in food inflation (percentage points, after minus before)")
-        abline(h = 0, lty = 2)
-        legend("topright",
-               legend = paste(levels(countries$region), " (n = ", table(countries$region), ")"),
-               fill   = region_cols,
-               bty    = "n")
-        medians <- aggregate(change ~ region, data = countries, FUN = median)
-        text(1:3, medians$change, labels = round(medians$change, 1), pos = 3, font = 2)
-        
+        ylab = "Year-on-year food price inflation (%)")
+abline(h = 0, lty = 2)
+legend("topright",
+       legend = paste(levels(df$region), " (n = ", table(df$region), " months)", sep = ""),
+       fill = region_cols, bty = "n")
+medians <- aggregate(Inflation ~ region, data = df, FUN = median)
+text(1:3, medians$Inflation, labels = paste("median", format(round(medians$Inflation, 1), nsmall = 1)), pos = 3, font = 2)
 dev.off()
+
 
 # ---------------------------------------------------------------------
 # SECTION 5. Summary table for the report                     (Marvin)
