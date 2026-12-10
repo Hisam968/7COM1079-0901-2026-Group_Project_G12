@@ -1,4 +1,4 @@
-"region","median_change","n","countries_rose"
-"Sub-Saharan Africa",6.27083333333334,17,12
-"MENA",-25.0658333333333,4,1
-"Asia & Caribbean",18.36125,4,4
+"region","median_inflation","mean_inflation","n_months"
+"Sub-Saharan Africa",4.88,13.2621985364302,3143
+"MENA",9.49,27.7275704225352,568
+"Asia & Caribbean",4.97,10.668755186722,723

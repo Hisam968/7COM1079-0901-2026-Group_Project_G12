@@ -79,6 +79,7 @@ legend("topright",
        legend = paste(levels(df$region), " (n = ", table(df$region), " months)", sep = ""),
        fill = region_cols, bty = "n")
 medians <- aggregate(Inflation ~ region, data = df, FUN = median)
+upper   <- aggregate(Inflation ~ region, data = df, FUN = quantile, probs = 0.75)
 text(1:3, medians$Inflation, labels = paste("median", format(round(medians$Inflation, 1), nsmall = 1)), pos = 3, font = 2)
 dev.off()
 
@@ -86,16 +87,13 @@ dev.off()
 # ---------------------------------------------------------------------
 # SECTION 5. Summary table for the report                     (Marvin)
 # ---------------------------------------------------------------------
-summary_table <- aggregate(change ~ region, data = countries, FUN = median)
-colnames(summary_table)[2] <- "median_change"
-summary_table$n <- as.vector(table(countries$region))
+summary_table <- aggregate(Inflation ~ region, data = df, FUN = median)
+colnames(summary_table)[2] <- "median_inflation"
+summary_table$mean_inflation <- aggregate(Inflation ~ region, data = df, FUN = mean)$Inflation
+summary_table$n_months <- as.vector(table(df$region))
 print(summary_table)
-
-
-countries$rose <- ifelse(countries$change > 0, 1, 0)   # 1 = inflation rose
-summary_table$countries_rose <- aggregate(rose ~ region, data = countries, FUN = sum)$rose
-
 write.csv(summary_table, "figures/table1_summary_by_region.csv", row.names = FALSE)
+
 
 
 
