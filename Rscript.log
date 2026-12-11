@@ -1,0 +1,53 @@
+[1] "Open"      "High"      "Low"       "Close"     "Inflation" "country"  
+[7] "ISO3"      "date"     
+[1] 4798
+[1] 364
+[1] 4434
+
+Sub-Saharan Africa               MENA   Asia & Caribbean 
+              3143                568                723 
+    Min.  1st Qu.   Median     Mean  3rd Qu.     Max. 
+-31.4700  -0.4875   5.3600  14.6923  16.3725 363.1000 
+[1] 35.91034
+              region Inflation
+1 Sub-Saharan Africa      4.88
+2               MENA      9.49
+3   Asia & Caribbean      4.97
+              region Inflation
+1 Sub-Saharan Africa  13.26220
+2               MENA  27.72757
+3   Asia & Caribbean  10.66876
+              region Inflation
+1 Sub-Saharan Africa  34.76001
+2               MENA  51.94191
+3   Asia & Caribbean  19.54642
+null device 
+          1 
+null device 
+          1 
+              region median_inflation mean_inflation n_months
+1 Sub-Saharan Africa             4.88       13.26220     3143
+2               MENA             9.49       27.72757      568
+3   Asia & Caribbean             4.97       10.66876      723
+
+	Shapiro-Wilk normality test
+
+data:  df$Inflation
+W = 0.57035, p-value < 2.2e-16
+
+
+	Pairwise comparisons using Wilcoxon rank sum test with continuity correction 
+
+data:  df$Inflation and df$region 
+
+                 Sub-Saharan Africa MENA   
+MENA             5.5e-12            -      
+Asia & Caribbean 0.16               2.3e-06
+
+P value adjustment method: holm 
+
+	Kruskal-Wallis rank sum test
+
+data:  Inflation by region
+Kruskal-Wallis chi-squared = 50.164, df = 2, p-value = 1.279e-11
+

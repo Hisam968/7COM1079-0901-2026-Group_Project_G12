@@ -1,3 +1,26 @@
+af75f19 - Murshed Jamil Alif <murshedjamilalif@gmail.com> - 2026-12-11 - Add hypothesis tests for the new research question
+3d4a49a - Marvin <ma25avx@herts.ac.uk> - 2026-12-10 - Update summary table for the new research question
+1ba19a4 - Omer Bin Wahid Latifi <ol25aaj@herts.ac.uk> - 2026-12-09 - Update boxplot for the new research question
+5881ca9 - busari-abdulmuiz <ab25ahf@herts.ac.uk> - 2026-12-09 - Update histogram for the new research question
+a871f45 - busari-abdulmuiz <ab25ahf@herts.ac.uk> - 2026-12-09 - Update histogram for the new research question
+30d3bbe - Hyee <mh25ahl@herts.ac.uk> - 2026-12-09 - Update descriptive statistics for the new research question - Summary and standard deviation of Inflation - Median, mean and standard deviation of Inflation by region - Remove the old statistics of the change variable
+b7b524a - MD Hisam Bin Hyee <mh25ahl@herts.ac.uk> - 2026-12-09 - Update descriptive statistics for the new research question
+e78f527 - Murshed Jamil Alif <ma25awc@herts.ac.uk> - 2026-12-08 - Revise research question and dataset details in README
+4900ba5 - Murshed Jamil Alif <ma25awc@herts.ac.uk> - 2026-12-08 - Change research question after feedback from our faculty
+4854f9a - Murshed Jamil Alif <ma25awc@herts.ac.uk> - 2026-12-08 - Merge branch 'main' of https://github.com/Hisam968/7COM1079-0901-2026-Group_Project_G12
+38e67c3 - Murshed Jamil Alif <ma25awc@herts.ac.uk> - 2026-12-08 - Change research question after feedback
+a0eafd8 - Omer Bin Wahid Latifi <ol25aaj@herts.ac.uk> - 2026-12-01 - Add basic histogram of the change (Figure 1)
+0720625 - Omer Bin Wahid Latifi <ol25aaj@herts.ac.uk> - 2026-12-01 - Label the median on each box in Figure 2
+891b908 - Murshed Jamil Alif <ma25awc@herts.ac.uk> - 2026-11-30 - Add hypothesis tests
+5986e12 - Marvin <ma25avx@herts.ac.uk> - 2026-11-28 - Update README with run steps and team roles
+ac5e477 - Hisam Youhana <68394462+Hisam968@users.noreply.github.com> - 2026-11-28 - Created New Read me
+d3018fb - Marvin <ma25avx@herts.ac.uk> - 2026-11-28 - Save the summary table for the report
+64cad1e - Marvin <ma25avx@herts.ac.uk> - 2026-11-28 - Count countries where inflation rose
+d7a59eb - Marvin <ma25avx@herts.ac.uk> - 2026-11-28 - Start summary table by region for the report
+a949059 - Abdulmuiz Busari <ab25ahf@herts.ac.uk> - 2026-11-25 - Merge remote changes, regenerate fig1
+94166e7 - Abdulmuiz Busari <ab25ahf@herts.ac.uk> - 2026-11-25 - added boxplot
+d0745be - Murshed Jamil Alif <ma25awc@herts.ac.uk> - 2026-11-25 - Revise README with project details and structure
+e9f0209 - Murshed Jamil Alif <ma25awc@herts.ac.uk> - 2026-11-25 - Add README banner and update project overview
 54f9b42 - Murshed Jamil Alif <ma25awc@herts.ac.uk> - 2026-11-25 - Merge remote changes and use Herts email for commits
 f49628d - Murshed Jamil Alif <ma25awc@herts.ac.uk> - 2026-11-25 - Quick update: my earlier commits showed my personal email, because I had set my Herts email only for this project folder, not globally. My laptop's global Git setting was still my personal email, from another project. I've now set my Herts email (ma25awc@herts.ac.uk) as my global Git email, so all my commits from now on will show it.
 4070df6 - Abdulmuiz Busari <ab25ahf@herts.ac.uk> - 2026-11-25 - Add legend to the boxplot
