@@ -1,3 +1,7 @@
+e9e8a97 - Murshed Jamil Alif <murshedjamilalif@gmail.com> - 2026-12-12 - Merge branch 'main' of https://github.com/Hisam968/7COM1079-0901-2026-Group_Project_G12
+0a52cf5 - Murshed Jamil Alif <murshedjamilalif@gmail.com> - 2026-12-12 - Use university email for commits
+c60c6b9 - Murshed Jamil Alif <ma25awc@herts.ac.uk> - 2026-12-11 - Delete New Read me
+ec782c0 - Murshed Jamil Alif <murshedjamilalif@gmail.com> - 2026-12-11 - Add final R log and Git log for the report appendices
 af75f19 - Murshed Jamil Alif <murshedjamilalif@gmail.com> - 2026-12-11 - Add hypothesis tests for the new research question
 3d4a49a - Marvin <ma25avx@herts.ac.uk> - 2026-12-10 - Update summary table for the new research question
 1ba19a4 - Omer Bin Wahid Latifi <ol25aaj@herts.ac.uk> - 2026-12-09 - Update boxplot for the new research question
