@@ -1,3 +1,5 @@
+bb1962e - Murshed Jamil Alif <ma25awc@herts.ac.uk> - 2026-12-12 - MENA stands for Middle East and North Africa. It's a standard regional grouping that the World Bank and the IMF both use.
+c48c0ac - Murshed Jamil Alif <murshedjamilalif@gmail.com> - 2026-12-12 - Use university email for commits
 e9e8a97 - Murshed Jamil Alif <murshedjamilalif@gmail.com> - 2026-12-12 - Merge branch 'main' of https://github.com/Hisam968/7COM1079-0901-2026-Group_Project_G12
 0a52cf5 - Murshed Jamil Alif <murshedjamilalif@gmail.com> - 2026-12-12 - Use university email for commits
 c60c6b9 - Murshed Jamil Alif <ma25awc@herts.ac.uk> - 2026-12-11 - Delete New Read me
