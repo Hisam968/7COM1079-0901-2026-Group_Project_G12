@@ -3,6 +3,7 @@
 # RQ: Is there a difference in mean food price inflation between
 # Sub-Saharan Africa, MENA, and Asia & the Caribbean,
 # from January 2008 to October 2023?
+# MENA stands for Middle East and North Africa. It's a standard regional grouping that the World Bank and the IMF both use.
 # =====================================================================
 
 # ---------------------------------------------------------------------
