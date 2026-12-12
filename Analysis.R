@@ -98,7 +98,7 @@ write.csv(summary_table, "figures/table1_summary_by_region.csv", row.names = FAL
 
 
 # ---------------------------------------------------------------------
-# SECTION 6. Hypothesis test
+# SECTION 6. Hypothesis test                                 (Alif)
 # ---------------------------------------------------------------------
 print(shapiro.test(df$Inflation))                       # normality check
 print(pairwise.wilcox.test(df$Inflation, df$region))    # main test (decision tree)
